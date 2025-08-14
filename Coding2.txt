@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Cara Mengatasi Pelajar Malas & Kurang Fokus</title>
+<meta name="description" content="Panduan lengkap langkah mengatasi pelajar malas dan kurang fokus ketika belajar." />
+<style>
+  :root{
+    --bg:#fafbff; --card:#ffffff; --ink:#222; --muted:#6b7280;
+    --brand:#0ea5e9; --brand-2:#22d3ee; --line:#e5e7eb; --ok:#16a34a; --warn:#f59e0b;
+    --radius:16px;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--ink);background:linear-gradient(180deg,#fff, var(--bg))}
+  a{color:inherit;text-decoration:none}
+  header{
+    position:sticky;top:0;z-index:20;
+    background:linear-gradient(90deg,rgba(255,255,255,.85),rgba(246,252,255,.85));
+    backdrop-filter:saturate(1.2) blur(6px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{
+    max-width:1100px;margin:auto;padding:12px 20px;display:flex;gap:14px;align-items:center;justify-content:space-between;
+  }
+  .brand{font-weight:800;letter-spacing:.3px;background:linear-gradient(90deg,var(--brand),var(--brand-2));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .menu{display:flex;gap:14px;flex-wrap:wrap}
+  .menu a{padding:8px 12px;border-radius:999px;border:1px solid transparent}
+  .menu a:hover{border-color:var(--line);background:#fff}
+  .wrap{max-width:1100px;margin:auto;padding:24px 20px}
+  .hero{
+    display:grid;grid-template-columns:1.2fr .8fr;gap:20px;align-items:center;margin-top:10px
+  }
+  .hero .card{padding:22px 22px 18px;border:1px solid var(--line);border-radius:var(--radius);background:var(--card);box-shadow:0 6px 18px rgba(2,6,23,.06)}
+  h1{margin:0 0 8px;font-size:clamp(22px,3vw,34px)}
+  .sub{color:var(--muted);margin:0 0 14px}
+  .quick{display:flex;gap:10px;flex-wrap:wrap}
+  .chip{border:1px dashed var(--line);padding:8px 12px;border-radius:999px;font-size:.92rem}
+  .go{display:inline-block;background:linear-gradient(90deg,var(--brand),var(--brand-2));color:#fff;padding:10px 14px;border-radius:12px;font-weight:600}
+  .grid{display:grid;gap:16px}
+  .grid.f2{grid-template-columns:repeat(2,1fr)}
+  .grid.f3{grid-template-columns:repeat(3,1fr)}
+  @media (max-width:900px){.hero{grid-template-columns:1fr}.grid.f2,.grid.f3{grid-template-columns:1fr}}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px;box-shadow:0 4px 12px rgba(2,6,23,.05)}
+  h2{margin:0 0 10px;font-size:clamp(18px,2.2vw,24px)}
+  h3{margin:8px 0 8px;font-size:1.05rem}
+  ul,ol{margin:8px 0 0 18px;line-height:1.65}
+  .tag{font-size:.82rem;color:#fff;background:var(--ok);padding:4px 8px;border-radius:999px}
+  .warn{background:var(--warn)}
+  table{width:100%;border-collapse:collapse;border:1px solid var(--line);overflow:hidden;border-radius:12px}
+  th,td{padding:10px;border-bottom:1px solid var(--line);text-align:left}
+  th{background:#f7fafc;font-weight:700}
+  .foot{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-top:24px}
+  footer{border-top:1px solid var(--line);padding:18px 20px;color:var(--muted);text-align:center}
+  .top{position:fixed;right:16px;bottom:16px;border-radius:999px;background:#0f172a;color:#fff;padding:10px 12px;font-weight:700;box-shadow:0 10px 30px rgba(0,0,0,.18)}
+  .top:hover{opacity:.9}
+  .tips li{margin-bottom:6px}
+  .kbd{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;background:#f3f4f6;border:1px solid var(--line);border-radius:8px;padding:2px 6px}
+</style>
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <div class="brand">Pelajar Fokus</div>
+      <nav class="menu" aria-label="Navigasi utama">
+        <a href="#pengenalan">Pengenalan</a>
+        <a href="#faktor">Faktor</a>
+        <a href="#langkah">Langkah</a>
+        <a href="#jadual">Jadual</a>
+        <a href="#sumber">Sumber</a>
+      </nav>
+    </div>
+  </header>
+
+
+  <main class="wrap">
+    <!-- HERO -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="card">
+        <h1 id="hero-title">Cara Mengatasi Pelajar Malas & Kurang Fokus</h1>
+        <p class="sub">Panduan praktikal yang mudah diikuti: urus masa, kawal gangguan, bina motivasi, dan kekalkan konsistensi.</p>
+        <div class="quick">
+          <span class="chip">Teknik Pomodoro</span>
+          <span class="chip">Matlamat SMART</span>
+          <span class="chip">Rutin 4 Fasa</span>
+          <a class="go" href="#langkah">Terus ke Langkah</a>
+        </div>
+      </div>
+      <div class="grid f1">
+        <div class="card">
+          <strong class="tag">Ringkas</strong>
+          <ul class="tips">
+            <li>Belajar 25 minit, rehat 5 minit (<span class="kbd">Pomodoro</span>).</li>
+            <li>Telefon di luar jangkauan semasa belajar.</li>
+            <li>Matlamat kecil + ganjaran kecil setiap hari.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- PENGENALAN -->
+    <section id="pengenalan" class="grid f2" aria-labelledby="sec-pengenalan">
+      <div class="card">
+        <h2 id="sec-pengenalan">Pengenalan</h2>
+        <p>Masalah kemalasan dan kurang fokus menjejaskan prestasi pelajar. Punca umum: gajet berlebihan, kurang motivasi, persekitaran tidak kondusif, serta pengurusan masa yang lemah. Panduan ini memecah langkah kepada unit kecil yang mudah diamalkan setiap hari.</p>
+      </div>
+      <div class="card">
+        <h2>Objektif</h2>
+        <ul>
+          <li>Mengenal pasti punca tingkah laku melengah dan kurang fokus.</li>
+          <li>Menyusun pelan tindakan harian yang realistik.</li>
+          <li>Menyokong pembentukan disiplin dan tabiat belajar sihat.</li>
+        </ul>
+      </div>
+    </section>
+
+
+    <!-- FAKTOR -->
+    <section id="faktor" class="grid f3" aria-labelledby="sec-faktor">
+      <div class="card">
+        <h2 id="sec-faktor">Faktor Penyebab</h2>
+        <ul>
+          <li>Penggunaan gajet/media sosial berlebihan.</li>
+          <li>Kurang minat dan makna terhadap subjek.</li>
+          <li>Tiada jadual/struktur masa yang jelas.</li>
+          <li>Persekitaran bising/bersepah.</li>
+          <li>Keletihan fizikal/mental, tidur tidak cukup.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2>Tanda-Tanda</h2>
+        <ul>
+          <li>Sering menangguh kerja (prokrastinasi).</li>
+          <li>Sukar memberi tumpuan >10–15 minit.</li>
+          <li>Mudah terdistraksi notifikasi/hiburan.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2><span class="tag warn">Nota Penting</span></h2>
+        <p>Fokus ialah kemahiran yang boleh dilatih. Mulakan kecil, konsisten, dan tingkatkan tempoh belajar secara beransur.</p>
+      </div>
+    </section>
+
+
+    <!-- LANGKAH (4 FASA) -->
+    <section id="langkah" class="grid f2" aria-labelledby="sec-langkah">
+      <div class="card">
+        <h2 id="sec-langkah">Fasa 1 — Kesedaran</h2>
+        <ul>
+          <li>Kaji punca peribadi (gajet, bosan, tidak faham topik).</li>
+          <li>Catat 3 matlamat SMART mingguan.</li>
+          <li>Pilih masa belajar tetap (contoh: 8.00–9.00 mlm).</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2>Fasa 2 — Rutin</h2>
+        <ul>
+          <li>Gunakan <strong>Pomodoro</strong>: 25 minit belajar, 5 minit rehat × 4.</li>
+          <li>Sediakan meja kemas, pencahayaan baik, air minum.</li>
+          <li>Telefon pada mod “Do Not Disturb”.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2>Fasa 3 — Teknik Fokus</h2>
+        <ul>
+          <li><strong>Active Recall</strong>: cuba jawab tanpa lihat nota.</li>
+          <li><strong>Spaced Repetition</strong>: ulang pada 1, 3, 7 hari.</li>
+          <li>Peta minda/nota ringkas untuk bab sukar.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2>Fasa 4 — Tindak Lanjut</h2>
+        <ul>
+          <li>Semak kemajuan mingguan (apa menjadi/apa tidak).</li>
+          <li>Ganjaran kecil selepas capai sasaran harian.</li>
+          <li>Sesuaikan jadual; kekalkan tabiat baik.</li>
+        </ul>
+      </div>
+    </section>
+
+
+    <!-- JADUAL -->
+    <section id="jadual" aria-labelledby="sec-jadual">
+      <div class="card">
+        <h2 id="sec-jadual">Contoh Jadual Belajar (Mingguan)</h2>
+        <table aria-label="Jadual belajar mingguan">
+          <thead><tr><th>Hari</th><th>Masa</th><th>Aktiviti</th></tr></thead>
+          <tbody>
+            <tr><td>Isnin</td><td>8.00–9.00 mlm</td><td>Matematik – latihan topik minggu ini</td></tr>
+            <tr><td>Selasa</td><td>8.00–9.00 mlm</td><td>Sains – ulangkaji bab terkini</td></tr>
+            <tr><td>Rabu</td><td>8.00–9.00 mlm</td><td>Bahasa – karangan/rumusan</td></tr>
+            <tr><td>Khamis</td><td>8.00–9.00 mlm</td><td>Sejarah/Geo – peta minda</td></tr>
+            <tr><td>Jumaat</td><td>Petang</td><td>Ulangkaji ringan + rehat</td></tr>
+          </tbody>
+        </table>
+        <div class="foot">
+          <span class="muted">Tip: kekalkan slot sama setiap hari untuk bina tabiat.</span>
+          <a class="go" href="#sumber">Rujuk Sumber</a>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- SUMBER -->
+    <section id="sumber" class="grid f2" aria-labelledby="sec-sumber">
+      <div class="card">
+        <h2 id="sec-sumber">Sumber Disyorkan</h2>
+        <ul>
+          <li><a href="https://www.moe.gov.my/" target="_blank" rel="noopener">Kementerian Pendidikan Malaysia</a></li>
+          <li><a href="https://pomofocus.io/" target="_blank" rel="noopener">Pemasa Pomodoro (web)</a></li>
+          <li><a href="https://www.mindmup.com/" target="_blank" rel="noopener">Peta Minda (MindMup)</a></li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2>Template Matlamat SMART</h2>
+        <p><strong>Spesifik:</strong> “Siapkan 2 set latihan Matematik bab Pecahan.”<br/>
+           <strong>Boleh diukur:</strong> 2 set selesai.<br/>
+           <strong>Boleh dicapai:</strong> 60 minit total (2×25 + rehat).<br/>
+           <strong>Relevan:</strong> Ujian minggu depan.<br/>
+           <strong>Tempoh:</strong> Hari ini sebelum 9.30 mlm.</p>
+      </div>
+    </section>
+  </main>
+
+
+  <a class="top" href="#home" aria-label="Kembali ke atas">↑</a>
+  <footer>© 2025 Pelajar Fokus — Panduan belajar berkesan.</footer>
+
+
+  <script>
+    // Tatal lembut untuk pautan dalaman
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click',e=>{
+        const targetId=a.getAttribute('href').slice(1);
+        const t=document.getElementById(targetId);
+        if(t){ e.preventDefault(); t.scrollIntoView({behavior:'smooth',block:'start'}); }
+      });
+    });
+  </script>
+</body>
+</html>
